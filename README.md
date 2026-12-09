@@ -1,7 +1,7 @@
 # Mini-Project #1: From Data Generation to Scientific Analysis
 
 ## Overview
-This repository contains two Python notebooks:
+This repository contains two Python notebooks for the Mini-Project:
 
 1. **`Q1_neural_spikes.ipynb`**: Modeling, visual/numerical analysis, validation checks, and multi-realization comparison of regular, irregular, and bursting neural firing patterns.
 2. **`Q2_laptop_analysis.ipynb`**: Data audit, cleaning, feature construction, exploratory analysis, outlier sensitivity analysis, and scientific interpretation of the laptop price dataset.
@@ -18,9 +18,9 @@ This repository contains two Python notebooks:
 ```bash
 pip install -r requirements.txt
 jupyter notebook
+```
 
-
-# Main Findings
+## Main Findings
 
 ### Question 1: Neural Spike Patterns
 - Similar mean firing rates (~10 Hz) can hide completely different firing patterns.
