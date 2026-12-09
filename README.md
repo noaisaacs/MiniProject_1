@@ -19,6 +19,7 @@ This repository contains two Python notebooks:
 pip install -r requirements.txt
 jupyter notebook
 
+
 # Main Findings
 
 ### Question 1: Neural Spike Patterns
